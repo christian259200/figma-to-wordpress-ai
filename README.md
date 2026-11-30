@@ -17,6 +17,12 @@ Material de la mentoría "De Figma a WordPress con IA" (30/11/2026). Todo está 
 | `docs` | Guía paso a paso (Word), guía de estilo de diseño, lista de preparación y manual completo del plugin |
 | `tests` | Pruebas automáticas con WordPress Playground y la API de Figma simulada |
 
+## Solo quiero el plugin
+
+Descarga **[pageport-1.3.0.zip](https://github.com/christian259200/figma-to-wordpress-ai/releases/latest)** (en Releases) y súbelo en WordPress: Plugins, Añadir nuevo plugin, Subir plugin.
+
+No uses el botón verde "Code, Download ZIP" para instalarlo: ese ZIP trae todo el proyecto y WordPress responde "No se encontraron plugins".
+
 ## Empezar (10 minutos)
 
 ```bash
