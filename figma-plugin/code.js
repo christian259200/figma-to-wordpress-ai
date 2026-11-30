@@ -113,7 +113,7 @@ async function main() {
 
   function Nav(parent) {
     const nav = Section(parent, 'Header', { pt: 28, pb: 28 });
-    nav.layoutMode = 'HORIZONTAL'; nav.primaryAxisAlignItems = 'SPACE_BETWEEN'; nav.counterAxisAlignItems = 'CENTER';
+    nav.layoutMode = 'HORIZONTAL'; nav.primaryAxisAlignItems = 'SPACE_BETWEEN'; nav.counterAxisAlignItems = 'CENTER'; nav.layoutSizingHorizontal = 'FILL'; nav.layoutSizingVertical = 'HUG';
     const logo = AL(nav, 'HORIZONTAL', { name: 'Logo', itemSpacing: 10, counterAxisAlignItems: 'CENTER' });
     const dot = figma.createEllipse(); dot.resize(14, 14); dot.fills = [solid(C.blue)]; dot.name = 'Dot'; logo.appendChild(dot);
     T(logo, 'Pengu Lab', { font: SEMI, size: 20 });
@@ -125,7 +125,7 @@ async function main() {
   }
   function Footer(parent) {
     const f = Section(parent, 'Footer', { pt: 40, pb: 40, fill: C.ink });
-    f.layoutMode = 'HORIZONTAL'; f.primaryAxisAlignItems = 'SPACE_BETWEEN'; f.counterAxisAlignItems = 'CENTER';
+    f.layoutMode = 'HORIZONTAL'; f.primaryAxisAlignItems = 'SPACE_BETWEEN'; f.counterAxisAlignItems = 'CENTER'; f.layoutSizingHorizontal = 'FILL'; f.layoutSizingVertical = 'HUG';
     T(f, '© 2026 Pengu Lab. Página de prueba de PagePort.', { size: 15, color: '#AEB7C6' });
     T(f, 'hola@pengulab.test', { size: 15, color: '#AEB7C6' });
   }
@@ -139,7 +139,7 @@ async function main() {
   const landing = Page('Landing', 0);
   Nav(landing);
   const hero = Section(landing, 'Hero', { pt: 64, pb: 104 });
-  hero.layoutMode = 'HORIZONTAL'; hero.itemSpacing = 72; hero.counterAxisAlignItems = 'CENTER';
+  hero.layoutMode = 'HORIZONTAL'; hero.itemSpacing = 72; hero.counterAxisAlignItems = 'CENTER'; hero.layoutSizingHorizontal = 'FILL'; hero.layoutSizingVertical = 'HUG';
   const heroText = AL(hero, 'VERTICAL', { name: 'Hero text', itemSpacing: 28 });
   heroText.layoutSizingHorizontal = 'FILL';
   const badge = AL(heroText, 'HORIZONTAL', { name: 'Badge', paddingLeft: 14, paddingRight: 14, paddingTop: 8, paddingBottom: 8, cornerRadius: 999 });
