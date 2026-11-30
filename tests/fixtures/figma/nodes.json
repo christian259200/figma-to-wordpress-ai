@@ -1,0 +1,2324 @@
+{
+ "name": "Estudio Demo",
+ "lastModified": "2026-11-20T10:00:00Z",
+ "thumbnailUrl": "",
+ "version": "1234567890",
+ "role": "owner",
+ "editorType": "figma",
+ "nodes": {
+  "1:2": {
+   "document": {
+    "id": "1:2",
+    "name": "Landing Demo",
+    "type": "FRAME",
+    "absoluteBoundingBox": {
+     "x": 0,
+     "y": 0,
+     "width": 1440,
+     "height": 2348
+    },
+    "fills": [
+     {
+      "blendMode": "NORMAL",
+      "type": "SOLID",
+      "color": {
+       "r": 0.9686274509803922,
+       "g": 0.9686274509803922,
+       "b": 0.9411764705882353,
+       "a": 1
+      }
+     }
+    ],
+    "layoutMode": "VERTICAL",
+    "itemSpacing": 0,
+    "counterAxisAlignItems": "CENTER",
+    "primaryAxisSizingMode": "AUTO",
+    "counterAxisSizingMode": "FIXED",
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "paddingTop": 0,
+    "paddingBottom": 0,
+    "clipsContent": true,
+    "exportSettings": [],
+    "children": [
+     {
+      "id": "10:0",
+      "name": "Nav",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 0,
+       "width": 1440,
+       "height": 88
+      },
+      "fills": [
+       {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+         "r": 0.9686274509803922,
+         "g": 0.9686274509803922,
+         "b": 0.9411764705882353,
+         "a": 1
+        }
+       }
+      ],
+      "layoutMode": "HORIZONTAL",
+      "primaryAxisAlignItems": "SPACE_BETWEEN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingLeft": 120,
+      "paddingRight": 120,
+      "paddingTop": 24,
+      "paddingBottom": 24,
+      "itemSpacing": 24,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "children": [
+       {
+        "id": "10:1",
+        "name": "Logo",
+        "type": "GROUP",
+        "absoluteBoundingBox": {
+         "x": 120,
+         "y": 24,
+         "width": 140,
+         "height": 40
+        },
+        "fills": [],
+        "children": [
+         {
+          "id": "10:2",
+          "name": "Mark",
+          "type": "VECTOR",
+          "absoluteBoundingBox": {
+           "x": 120,
+           "y": 24,
+           "width": 40,
+           "height": 40
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.3333333333333333,
+             "b": 0.7843137254901961,
+             "a": 1
+            }
+           }
+          ]
+         },
+         {
+          "id": "10:3",
+          "name": "Wordmark",
+          "type": "VECTOR",
+          "absoluteBoundingBox": {
+           "x": 172,
+           "y": 34,
+           "width": 88,
+           "height": 20
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.06666666666666667,
+             "g": 0.06666666666666667,
+             "b": 0.06666666666666667,
+             "a": 1
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "10:4",
+        "name": "Links",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+         "x": 576,
+         "y": 34,
+         "width": 240,
+         "height": 20
+        },
+        "fills": [],
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 32,
+        "counterAxisAlignItems": "CENTER",
+        "primaryAxisSizingMode": "AUTO",
+        "counterAxisSizingMode": "AUTO",
+        "layoutSizingHorizontal": "HUG",
+        "layoutSizingVertical": "HUG",
+        "children": [
+         {
+          "id": "100:101",
+          "name": "Servicios",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 576,
+           "y": 34,
+           "width": 70,
+           "height": 20
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.10588235294117647,
+             "g": 0.10588235294117647,
+             "b": 0.10588235294117647,
+             "a": 1
+            }
+           }
+          ],
+          "characters": "Servicios",
+          "style": {
+           "fontFamily": "DM Sans",
+           "fontPostScriptName": null,
+           "fontWeight": 500,
+           "fontSize": 16,
+           "textAutoResize": "WIDTH_AND_HEIGHT",
+           "textAlignHorizontal": "LEFT",
+           "textAlignVertical": "TOP",
+           "letterSpacing": 0,
+           "lineHeightPx": 20,
+           "lineHeightPercentFontSize": 125,
+           "lineHeightUnit": "PIXELS",
+           "hyperlink": {
+            "type": "URL",
+            "url": "https://example.com/servicios"
+           }
+          },
+          "characterStyleOverrides": [],
+          "styleOverrideTable": {},
+          "lineTypes": [
+           "NONE"
+          ],
+          "lineIndentations": [
+           0
+          ]
+         },
+         {
+          "id": "102:103",
+          "name": "Casos",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 678,
+           "y": 34,
+           "width": 48,
+           "height": 20
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.10588235294117647,
+             "g": 0.10588235294117647,
+             "b": 0.10588235294117647,
+             "a": 1
+            }
+           }
+          ],
+          "characters": "Casos",
+          "style": {
+           "fontFamily": "DM Sans",
+           "fontPostScriptName": null,
+           "fontWeight": 500,
+           "fontSize": 16,
+           "textAutoResize": "WIDTH_AND_HEIGHT",
+           "textAlignHorizontal": "LEFT",
+           "textAlignVertical": "TOP",
+           "letterSpacing": 0,
+           "lineHeightPx": 20,
+           "lineHeightPercentFontSize": 125,
+           "lineHeightUnit": "PIXELS"
+          },
+          "characterStyleOverrides": [],
+          "styleOverrideTable": {},
+          "lineTypes": [
+           "NONE"
+          ],
+          "lineIndentations": [
+           0
+          ]
+         },
+         {
+          "id": "104:105",
+          "name": "Precios",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 758,
+           "y": 34,
+           "width": 58,
+           "height": 20
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.10588235294117647,
+             "g": 0.10588235294117647,
+             "b": 0.10588235294117647,
+             "a": 1
+            }
+           }
+          ],
+          "characters": "Precios",
+          "style": {
+           "fontFamily": "DM Sans",
+           "fontPostScriptName": null,
+           "fontWeight": 500,
+           "fontSize": 16,
+           "textAutoResize": "WIDTH_AND_HEIGHT",
+           "textAlignHorizontal": "LEFT",
+           "textAlignVertical": "TOP",
+           "letterSpacing": 0,
+           "lineHeightPx": 20,
+           "lineHeightPercentFontSize": 125,
+           "lineHeightUnit": "PIXELS"
+          },
+          "characterStyleOverrides": [],
+          "styleOverrideTable": {},
+          "lineTypes": [
+           "NONE"
+          ],
+          "lineIndentations": [
+           0
+          ]
+         }
+        ]
+       },
+       {
+        "id": "106:107",
+        "name": "Button/Primary",
+        "type": "INSTANCE",
+        "absoluteBoundingBox": {
+         "x": 1132,
+         "y": 22,
+         "width": 188,
+         "height": 44
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 0.0784313725490196,
+           "g": 0.3333333333333333,
+           "b": 0.7843137254901961,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "strokeWeight": 0,
+        "strokeAlign": "INSIDE",
+        "cornerRadius": 999,
+        "layoutMode": "HORIZONTAL",
+        "primaryAxisSizingMode": "AUTO",
+        "counterAxisSizingMode": "AUTO",
+        "primaryAxisAlignItems": "CENTER",
+        "counterAxisAlignItems": "CENTER",
+        "paddingLeft": 24,
+        "paddingRight": 24,
+        "paddingTop": 12,
+        "paddingBottom": 12,
+        "itemSpacing": 8,
+        "layoutSizingHorizontal": "HUG",
+        "layoutSizingVertical": "HUG",
+        "effects": [],
+        "children": [
+         {
+          "id": "108:109",
+          "name": "Label",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 1156,
+           "y": 34,
+           "width": 140,
+           "height": 20
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 1,
+             "g": 1,
+             "b": 1,
+             "a": 1
+            }
+           }
+          ],
+          "characters": "Reservar llamada",
+          "style": {
+           "fontFamily": "DM Sans",
+           "fontPostScriptName": null,
+           "fontWeight": 600,
+           "fontSize": 16,
+           "textAutoResize": "WIDTH_AND_HEIGHT",
+           "textAlignHorizontal": "LEFT",
+           "textAlignVertical": "TOP",
+           "letterSpacing": 0,
+           "lineHeightPx": 20,
+           "lineHeightPercentFontSize": 125,
+           "lineHeightUnit": "PIXELS",
+           "hyperlink": {
+            "type": "URL",
+            "url": "https://example.com/reservar"
+           }
+          },
+          "characterStyleOverrides": [],
+          "styleOverrideTable": {},
+          "lineTypes": [
+           "NONE"
+          ],
+          "lineIndentations": [
+           0
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "20:0",
+      "name": "Hero",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 88,
+       "width": 1440,
+       "height": 640
+      },
+      "fills": [],
+      "layoutMode": "NONE",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "clipsContent": true,
+      "children": [
+       {
+        "id": "20:1",
+        "name": "Hero photo",
+        "type": "RECTANGLE",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 88,
+         "width": 1440,
+         "height": 640
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageRef": "a1b2c3d4e5f6heroimage00000000000000001"
+         },
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 0.043137254901960784,
+           "g": 0.08235294117647059,
+           "b": 0.18823529411764706,
+           "a": 1
+          },
+          "opacity": 0.55
+         }
+        ]
+       },
+       {
+        "id": "110:111",
+        "name": "Eyebrow",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 120,
+         "y": 238,
+         "width": 330,
+         "height": 20
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 0.9137254901960784,
+           "g": 0.9450980392156862,
+           "b": 0.22745098039215686,
+           "a": 1
+          }
+         }
+        ],
+        "characters": "Agencia de marketing con IA",
+        "style": {
+         "fontFamily": "DM Sans",
+         "fontPostScriptName": null,
+         "fontWeight": 700,
+         "fontSize": 14,
+         "textAutoResize": "WIDTH_AND_HEIGHT",
+         "textAlignHorizontal": "LEFT",
+         "textAlignVertical": "TOP",
+         "letterSpacing": 2,
+         "lineHeightPx": 18,
+         "lineHeightPercentFontSize": 128.57142857142858,
+         "lineHeightUnit": "PIXELS",
+         "textCase": "UPPER"
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "112:113",
+        "name": "Title",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 120,
+         "y": 274,
+         "width": 760,
+         "height": 128
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 1,
+           "g": 1,
+           "b": 1,
+           "a": 1
+          }
+         }
+        ],
+        "characters": "Diseños de Figma convertidos en páginas que tu equipo puede editar",
+        "style": {
+         "fontFamily": "DM Sans",
+         "fontPostScriptName": null,
+         "fontWeight": 700,
+         "fontSize": 56,
+         "textAutoResize": "HEIGHT",
+         "textAlignHorizontal": "LEFT",
+         "textAlignVertical": "TOP",
+         "letterSpacing": 0,
+         "lineHeightPx": 64,
+         "lineHeightPercentFontSize": 114.28571428571428,
+         "lineHeightUnit": "PIXELS"
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "114:115",
+        "name": "Intro",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 120,
+         "y": 426,
+         "width": 620,
+         "height": 60
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 0.9019607843137255,
+           "g": 0.9098039215686274,
+           "b": 0.9333333333333333,
+           "a": 1
+          }
+         }
+        ],
+        "characters": "Pasa de la maqueta a WordPress sin rehacer nada: secciones, textos, imágenes y botones quedan como bloques nativos de Elementor.",
+        "style": {
+         "fontFamily": "DM Sans",
+         "fontPostScriptName": null,
+         "fontWeight": 400,
+         "fontSize": 20,
+         "textAutoResize": "HEIGHT",
+         "textAlignHorizontal": "LEFT",
+         "textAlignVertical": "TOP",
+         "letterSpacing": 0,
+         "lineHeightPx": 30,
+         "lineHeightPercentFontSize": 150,
+         "lineHeightUnit": "PIXELS"
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "116:117",
+        "name": "Button/Accent",
+        "type": "INSTANCE",
+        "absoluteBoundingBox": {
+         "x": 120,
+         "y": 518,
+         "width": 150,
+         "height": 52
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 0.9137254901960784,
+           "g": 0.9450980392156862,
+           "b": 0.22745098039215686,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "strokeWeight": 0,
+        "strokeAlign": "INSIDE",
+        "cornerRadius": 12,
+        "layoutMode": "HORIZONTAL",
+        "primaryAxisSizingMode": "AUTO",
+        "counterAxisSizingMode": "AUTO",
+        "primaryAxisAlignItems": "CENTER",
+        "counterAxisAlignItems": "CENTER",
+        "paddingLeft": 28,
+        "paddingRight": 28,
+        "paddingTop": 16,
+        "paddingBottom": 16,
+        "itemSpacing": 8,
+        "layoutSizingHorizontal": "HUG",
+        "layoutSizingVertical": "HUG",
+        "effects": [],
+        "children": [
+         {
+          "id": "118:119",
+          "name": "Label",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 148,
+           "y": 534,
+           "width": 94,
+           "height": 20
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.06666666666666667,
+             "g": 0.06666666666666667,
+             "b": 0.06666666666666667,
+             "a": 1
+            }
+           }
+          ],
+          "characters": "Ver casos",
+          "style": {
+           "fontFamily": "DM Sans",
+           "fontPostScriptName": null,
+           "fontWeight": 600,
+           "fontSize": 16,
+           "textAutoResize": "WIDTH_AND_HEIGHT",
+           "textAlignHorizontal": "LEFT",
+           "textAlignVertical": "TOP",
+           "letterSpacing": 0,
+           "lineHeightPx": 20,
+           "lineHeightPercentFontSize": 125,
+           "lineHeightUnit": "PIXELS"
+          },
+          "characterStyleOverrides": [],
+          "styleOverrideTable": {},
+          "lineTypes": [
+           "NONE"
+          ],
+          "lineIndentations": [
+           0
+          ]
+         }
+        ]
+       },
+       {
+        "id": "120:121",
+        "name": "Button/Ghost",
+        "type": "INSTANCE",
+        "absoluteBoundingBox": {
+         "x": 286,
+         "y": 518,
+         "width": 220,
+         "height": 52
+        },
+        "fills": [],
+        "strokes": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 1,
+           "g": 1,
+           "b": 1,
+           "a": 1
+          }
+         }
+        ],
+        "strokeWeight": 1.5,
+        "strokeAlign": "INSIDE",
+        "cornerRadius": 12,
+        "layoutMode": "HORIZONTAL",
+        "primaryAxisSizingMode": "AUTO",
+        "counterAxisSizingMode": "AUTO",
+        "primaryAxisAlignItems": "CENTER",
+        "counterAxisAlignItems": "CENTER",
+        "paddingLeft": 28,
+        "paddingRight": 28,
+        "paddingTop": 16,
+        "paddingBottom": 16,
+        "itemSpacing": 8,
+        "layoutSizingHorizontal": "HUG",
+        "layoutSizingVertical": "HUG",
+        "effects": [],
+        "children": [
+         {
+          "id": "122:123",
+          "name": "Label",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 314,
+           "y": 534,
+           "width": 164,
+           "height": 20
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 1,
+             "g": 1,
+             "b": 1,
+             "a": 1
+            }
+           }
+          ],
+          "characters": "Hablar con nosotros",
+          "style": {
+           "fontFamily": "DM Sans",
+           "fontPostScriptName": null,
+           "fontWeight": 600,
+           "fontSize": 16,
+           "textAutoResize": "WIDTH_AND_HEIGHT",
+           "textAlignHorizontal": "LEFT",
+           "textAlignVertical": "TOP",
+           "letterSpacing": 0,
+           "lineHeightPx": 20,
+           "lineHeightPercentFontSize": 125,
+           "lineHeightUnit": "PIXELS"
+          },
+          "characterStyleOverrides": [],
+          "styleOverrideTable": {},
+          "lineTypes": [
+           "NONE"
+          ],
+          "lineIndentations": [
+           0
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "30:0",
+      "name": "Services",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 728,
+       "width": 1440,
+       "height": 636
+      },
+      "fills": [
+       {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+         "r": 1,
+         "g": 1,
+         "b": 1,
+         "a": 1
+        }
+       }
+      ],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 48,
+      "counterAxisAlignItems": "CENTER",
+      "paddingLeft": 120,
+      "paddingRight": 120,
+      "paddingTop": 96,
+      "paddingBottom": 96,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "children": [
+       {
+        "id": "138:139",
+        "name": "Section title",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 595,
+         "y": 824,
+         "width": 250,
+         "height": 48
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 0.10588235294117647,
+           "g": 0.10588235294117647,
+           "b": 0.10588235294117647,
+           "a": 1
+          }
+         }
+        ],
+        "characters": "Qué hacemos",
+        "style": {
+         "fontFamily": "DM Sans",
+         "fontPostScriptName": null,
+         "fontWeight": 700,
+         "fontSize": 40,
+         "textAutoResize": "WIDTH_AND_HEIGHT",
+         "textAlignHorizontal": "CENTER",
+         "textAlignVertical": "TOP",
+         "letterSpacing": 0,
+         "lineHeightPx": 48,
+         "lineHeightPercentFontSize": 120,
+         "lineHeightUnit": "PIXELS"
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "140:141",
+        "name": "Hidden note",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 595,
+         "y": 880,
+         "width": 250,
+         "height": 20
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 0.10588235294117647,
+           "g": 0.10588235294117647,
+           "b": 0.10588235294117647,
+           "a": 1
+          }
+         }
+        ],
+        "characters": "Nota interna que no se publica",
+        "style": {
+         "fontFamily": "DM Sans",
+         "fontPostScriptName": null,
+         "fontWeight": 400,
+         "fontSize": 16,
+         "textAutoResize": "HEIGHT",
+         "textAlignHorizontal": "LEFT",
+         "textAlignVertical": "TOP",
+         "letterSpacing": 0,
+         "lineHeightPx": 20,
+         "lineHeightPercentFontSize": 125,
+         "lineHeightUnit": "PIXELS"
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ],
+        "visible": false
+       },
+       {
+        "id": "142:143",
+        "name": "Section intro",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 400,
+         "y": 920,
+         "width": 640,
+         "height": 56
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 0.3333333333333333,
+           "g": 0.3333333333333333,
+           "b": 0.3333333333333333,
+           "a": 1
+          }
+         }
+        ],
+        "characters": "Tres servicios conectados para que cada euro de marketing tenga un número detrás.",
+        "style": {
+         "fontFamily": "DM Sans",
+         "fontPostScriptName": null,
+         "fontWeight": 400,
+         "fontSize": 18,
+         "textAutoResize": "HEIGHT",
+         "textAlignHorizontal": "CENTER",
+         "textAlignVertical": "TOP",
+         "letterSpacing": 0,
+         "lineHeightPx": 28,
+         "lineHeightPercentFontSize": 155.55555555555557,
+         "lineHeightUnit": "PIXELS"
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "30:5",
+        "name": "Cards",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+         "x": 120,
+         "y": 1024,
+         "width": 1200,
+         "height": 244
+        },
+        "fills": [],
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 24,
+        "counterAxisAlignItems": "MIN",
+        "layoutSizingHorizontal": "FILL",
+        "layoutSizingVertical": "HUG",
+        "children": [
+         {
+          "id": "30:10",
+          "name": "Card SEO",
+          "type": "FRAME",
+          "absoluteBoundingBox": {
+           "x": 120,
+           "y": 1024,
+           "width": 384,
+           "height": 244
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.9686274509803922,
+             "g": 0.9686274509803922,
+             "b": 0.9411764705882353,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.8980392156862745,
+             "g": 0.8980392156862745,
+             "b": 0.8627450980392157,
+             "a": 1
+            }
+           }
+          ],
+          "strokeWeight": 1,
+          "strokeAlign": "INSIDE",
+          "cornerRadius": 16,
+          "effects": [
+           {
+            "type": "DROP_SHADOW",
+            "visible": true,
+            "color": {
+             "r": 0,
+             "g": 0,
+             "b": 0,
+             "a": 0.06
+            },
+            "blendMode": "NORMAL",
+            "offset": {
+             "x": 0,
+             "y": 8
+            },
+            "radius": 24,
+            "spread": 0
+           }
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingLeft": 32,
+          "paddingRight": 32,
+          "paddingTop": 32,
+          "paddingBottom": 32,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutGrow": 1,
+          "children": [
+           {
+            "id": "30:11",
+            "name": "Icon/SEO",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+             "x": 152,
+             "y": 1056,
+             "width": 48,
+             "height": 48
+            },
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+             {
+              "id": "30:911",
+              "name": "Vector",
+              "type": "VECTOR",
+              "absoluteBoundingBox": {
+               "x": 158,
+               "y": 1062,
+               "width": 36,
+               "height": 36
+              },
+              "fills": [
+               {
+                "blendMode": "NORMAL",
+                "type": "SOLID",
+                "color": {
+                 "r": 0.0784313725490196,
+                 "g": 0.3333333333333333,
+                 "b": 0.7843137254901961,
+                 "a": 1
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "id": "124:125",
+            "name": "Card title",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 152,
+             "y": 1120,
+             "width": 320,
+             "height": 28
+            },
+            "fills": [
+             {
+              "blendMode": "NORMAL",
+              "type": "SOLID",
+              "color": {
+               "r": 0.10588235294117647,
+               "g": 0.10588235294117647,
+               "b": 0.10588235294117647,
+               "a": 1
+              }
+             }
+            ],
+            "characters": "SEO que se mide",
+            "style": {
+             "fontFamily": "DM Sans",
+             "fontPostScriptName": null,
+             "fontWeight": 600,
+             "fontSize": 22,
+             "textAutoResize": "HEIGHT",
+             "textAlignHorizontal": "LEFT",
+             "textAlignVertical": "TOP",
+             "letterSpacing": 0,
+             "lineHeightPx": 28,
+             "lineHeightPercentFontSize": 127.27272727272727,
+             "lineHeightUnit": "PIXELS"
+            },
+            "characterStyleOverrides": [],
+            "styleOverrideTable": {},
+            "lineTypes": [
+             "NONE"
+            ],
+            "lineIndentations": [
+             0
+            ],
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "HUG"
+           },
+           {
+            "id": "126:127",
+            "name": "Card body",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 152,
+             "y": 1164,
+             "width": 320,
+             "height": 72
+            },
+            "fills": [
+             {
+              "blendMode": "NORMAL",
+              "type": "SOLID",
+              "color": {
+               "r": 0.3333333333333333,
+               "g": 0.3333333333333333,
+               "b": 0.3333333333333333,
+               "a": 1
+              }
+             }
+            ],
+            "characters": "Auditamos tu web y detectamos lo que frena tus ventas en buscadores.",
+            "style": {
+             "fontFamily": "DM Sans",
+             "fontPostScriptName": null,
+             "fontWeight": 400,
+             "fontSize": 16,
+             "textAutoResize": "HEIGHT",
+             "textAlignHorizontal": "LEFT",
+             "textAlignVertical": "TOP",
+             "letterSpacing": 0,
+             "lineHeightPx": 24,
+             "lineHeightPercentFontSize": 150,
+             "lineHeightUnit": "PIXELS"
+            },
+            "characterStyleOverrides": [
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             0,
+             1,
+             1,
+             1,
+             1,
+             1,
+             1,
+             1,
+             1,
+             1,
+             1
+            ],
+            "styleOverrideTable": {
+             "1": {
+              "fontWeight": 700
+             }
+            },
+            "lineTypes": [
+             "NONE"
+            ],
+            "lineIndentations": [
+             0
+            ],
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "HUG"
+           },
+           {
+            "id": "30:90",
+            "name": "Badge",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+             "x": 416,
+             "y": 1048,
+             "width": 64,
+             "height": 24
+            },
+            "layoutPositioning": "ABSOLUTE",
+            "fills": [
+             {
+              "blendMode": "NORMAL",
+              "type": "SOLID",
+              "color": {
+               "r": 0.9137254901960784,
+               "g": 0.9450980392156862,
+               "b": 0.22745098039215686,
+               "a": 1
+              }
+             }
+            ],
+            "cornerRadius": 999,
+            "layoutMode": "HORIZONTAL",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "paddingLeft": 10,
+            "paddingRight": 10,
+            "paddingTop": 4,
+            "paddingBottom": 4,
+            "children": [
+             {
+              "id": "128:129",
+              "name": "Badge text",
+              "type": "TEXT",
+              "absoluteBoundingBox": {
+               "x": 426,
+               "y": 1052,
+               "width": 44,
+               "height": 16
+              },
+              "fills": [
+               {
+                "blendMode": "NORMAL",
+                "type": "SOLID",
+                "color": {
+                 "r": 0.10588235294117647,
+                 "g": 0.10588235294117647,
+                 "b": 0.10588235294117647,
+                 "a": 1
+                }
+               }
+              ],
+              "characters": "Nuevo",
+              "style": {
+               "fontFamily": "DM Sans",
+               "fontPostScriptName": null,
+               "fontWeight": 700,
+               "fontSize": 12,
+               "textAutoResize": "WIDTH_AND_HEIGHT",
+               "textAlignHorizontal": "LEFT",
+               "textAlignVertical": "TOP",
+               "letterSpacing": 0,
+               "lineHeightPx": 15,
+               "lineHeightPercentFontSize": 125,
+               "lineHeightUnit": "PIXELS"
+              },
+              "characterStyleOverrides": [],
+              "styleOverrideTable": {},
+              "lineTypes": [
+               "NONE"
+              ],
+              "lineIndentations": [
+               0
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": "30:20",
+          "name": "Card Ads",
+          "type": "FRAME",
+          "absoluteBoundingBox": {
+           "x": 528,
+           "y": 1024,
+           "width": 384,
+           "height": 244
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.9686274509803922,
+             "g": 0.9686274509803922,
+             "b": 0.9411764705882353,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.8980392156862745,
+             "g": 0.8980392156862745,
+             "b": 0.8627450980392157,
+             "a": 1
+            }
+           }
+          ],
+          "strokeWeight": 1,
+          "strokeAlign": "INSIDE",
+          "cornerRadius": 16,
+          "effects": [
+           {
+            "type": "DROP_SHADOW",
+            "visible": true,
+            "color": {
+             "r": 0,
+             "g": 0,
+             "b": 0,
+             "a": 0.06
+            },
+            "blendMode": "NORMAL",
+            "offset": {
+             "x": 0,
+             "y": 8
+            },
+            "radius": 24,
+            "spread": 0
+           }
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingLeft": 32,
+          "paddingRight": 32,
+          "paddingTop": 32,
+          "paddingBottom": 32,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutGrow": 1,
+          "children": [
+           {
+            "id": "30:21",
+            "name": "Icon/Ads",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+             "x": 560,
+             "y": 1056,
+             "width": 48,
+             "height": 48
+            },
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+             {
+              "id": "30:921",
+              "name": "Vector",
+              "type": "VECTOR",
+              "absoluteBoundingBox": {
+               "x": 566,
+               "y": 1062,
+               "width": 36,
+               "height": 36
+              },
+              "fills": [
+               {
+                "blendMode": "NORMAL",
+                "type": "SOLID",
+                "color": {
+                 "r": 0.8784313725490196,
+                 "g": 0.6313725490196078,
+                 "b": 0,
+                 "a": 1
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "id": "130:131",
+            "name": "Card title",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 560,
+             "y": 1120,
+             "width": 320,
+             "height": 28
+            },
+            "fills": [
+             {
+              "blendMode": "NORMAL",
+              "type": "SOLID",
+              "color": {
+               "r": 0.10588235294117647,
+               "g": 0.10588235294117647,
+               "b": 0.10588235294117647,
+               "a": 1
+              }
+             }
+            ],
+            "characters": "Anuncios con datos",
+            "style": {
+             "fontFamily": "DM Sans",
+             "fontPostScriptName": null,
+             "fontWeight": 600,
+             "fontSize": 22,
+             "textAutoResize": "HEIGHT",
+             "textAlignHorizontal": "LEFT",
+             "textAlignVertical": "TOP",
+             "letterSpacing": 0,
+             "lineHeightPx": 28,
+             "lineHeightPercentFontSize": 127.27272727272727,
+             "lineHeightUnit": "PIXELS"
+            },
+            "characterStyleOverrides": [],
+            "styleOverrideTable": {},
+            "lineTypes": [
+             "NONE"
+            ],
+            "lineIndentations": [
+             0
+            ],
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "HUG"
+           },
+           {
+            "id": "132:133",
+            "name": "Card body",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 560,
+             "y": 1164,
+             "width": 320,
+             "height": 72
+            },
+            "fills": [
+             {
+              "blendMode": "NORMAL",
+              "type": "SOLID",
+              "color": {
+               "r": 0.3333333333333333,
+               "g": 0.3333333333333333,
+               "b": 0.3333333333333333,
+               "a": 1
+              }
+             }
+            ],
+            "characters": "Campañas en Meta y Google con creatividades probadas cada semana.",
+            "style": {
+             "fontFamily": "DM Sans",
+             "fontPostScriptName": null,
+             "fontWeight": 400,
+             "fontSize": 16,
+             "textAutoResize": "HEIGHT",
+             "textAlignHorizontal": "LEFT",
+             "textAlignVertical": "TOP",
+             "letterSpacing": 0,
+             "lineHeightPx": 24,
+             "lineHeightPercentFontSize": 150,
+             "lineHeightUnit": "PIXELS"
+            },
+            "characterStyleOverrides": [],
+            "styleOverrideTable": {},
+            "lineTypes": [
+             "NONE"
+            ],
+            "lineIndentations": [
+             0
+            ],
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "HUG"
+           }
+          ]
+         },
+         {
+          "id": "30:30",
+          "name": "Card Web",
+          "type": "FRAME",
+          "absoluteBoundingBox": {
+           "x": 936,
+           "y": 1024,
+           "width": 384,
+           "height": 244
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.9686274509803922,
+             "g": 0.9686274509803922,
+             "b": 0.9411764705882353,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.8980392156862745,
+             "g": 0.8980392156862745,
+             "b": 0.8627450980392157,
+             "a": 1
+            }
+           }
+          ],
+          "strokeWeight": 1,
+          "strokeAlign": "INSIDE",
+          "cornerRadius": 16,
+          "effects": [
+           {
+            "type": "DROP_SHADOW",
+            "visible": true,
+            "color": {
+             "r": 0,
+             "g": 0,
+             "b": 0,
+             "a": 0.06
+            },
+            "blendMode": "NORMAL",
+            "offset": {
+             "x": 0,
+             "y": 8
+            },
+            "radius": 24,
+            "spread": 0
+           }
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingLeft": 32,
+          "paddingRight": 32,
+          "paddingTop": 32,
+          "paddingBottom": 32,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutGrow": 1,
+          "children": [
+           {
+            "id": "30:31",
+            "name": "Icon/Web",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+             "x": 968,
+             "y": 1056,
+             "width": 48,
+             "height": 48
+            },
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+             {
+              "id": "30:931",
+              "name": "Vector",
+              "type": "VECTOR",
+              "absoluteBoundingBox": {
+               "x": 974,
+               "y": 1062,
+               "width": 36,
+               "height": 36
+              },
+              "fills": [
+               {
+                "blendMode": "NORMAL",
+                "type": "SOLID",
+                "color": {
+                 "r": 0.1803921568627451,
+                 "g": 0.6196078431372549,
+                 "b": 0.41568627450980394,
+                 "a": 1
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "id": "134:135",
+            "name": "Card title",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 968,
+             "y": 1120,
+             "width": 320,
+             "height": 28
+            },
+            "fills": [
+             {
+              "blendMode": "NORMAL",
+              "type": "SOLID",
+              "color": {
+               "r": 0.10588235294117647,
+               "g": 0.10588235294117647,
+               "b": 0.10588235294117647,
+               "a": 1
+              }
+             }
+            ],
+            "characters": "Webs que convierten",
+            "style": {
+             "fontFamily": "DM Sans",
+             "fontPostScriptName": null,
+             "fontWeight": 600,
+             "fontSize": 22,
+             "textAutoResize": "HEIGHT",
+             "textAlignHorizontal": "LEFT",
+             "textAlignVertical": "TOP",
+             "letterSpacing": 0,
+             "lineHeightPx": 28,
+             "lineHeightPercentFontSize": 127.27272727272727,
+             "lineHeightUnit": "PIXELS"
+            },
+            "characterStyleOverrides": [],
+            "styleOverrideTable": {},
+            "lineTypes": [
+             "NONE"
+            ],
+            "lineIndentations": [
+             0
+            ],
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "HUG"
+           },
+           {
+            "id": "136:137",
+            "name": "Card body",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 968,
+             "y": 1164,
+             "width": 320,
+             "height": 72
+            },
+            "fills": [
+             {
+              "blendMode": "NORMAL",
+              "type": "SOLID",
+              "color": {
+               "r": 0.3333333333333333,
+               "g": 0.3333333333333333,
+               "b": 0.3333333333333333,
+               "a": 1
+              }
+             }
+            ],
+            "characters": "Del diseño en Figma a una página que tu equipo edita en minutos.",
+            "style": {
+             "fontFamily": "DM Sans",
+             "fontPostScriptName": null,
+             "fontWeight": 400,
+             "fontSize": 16,
+             "textAutoResize": "HEIGHT",
+             "textAlignHorizontal": "LEFT",
+             "textAlignVertical": "TOP",
+             "letterSpacing": 0,
+             "lineHeightPx": 24,
+             "lineHeightPercentFontSize": 150,
+             "lineHeightUnit": "PIXELS"
+            },
+            "characterStyleOverrides": [],
+            "styleOverrideTable": {},
+            "lineTypes": [
+             "NONE"
+            ],
+            "lineIndentations": [
+             0
+            ],
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "HUG"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "40:0",
+      "name": "How we work",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 1364,
+       "width": 1440,
+       "height": 612
+      },
+      "fills": [
+       {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+         "r": 0.9686274509803922,
+         "g": 0.9686274509803922,
+         "b": 0.9411764705882353,
+         "a": 1
+        }
+       }
+      ],
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 64,
+      "counterAxisAlignItems": "CENTER",
+      "paddingLeft": 120,
+      "paddingRight": 120,
+      "paddingTop": 96,
+      "paddingBottom": 96,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "children": [
+       {
+        "id": "40:1",
+        "name": "Team photo",
+        "type": "RECTANGLE",
+        "absoluteBoundingBox": {
+         "x": 120,
+         "y": 1460,
+         "width": 560,
+         "height": 420
+        },
+        "cornerRadius": 24,
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "IMAGE",
+          "scaleMode": "FILL",
+          "imageRef": "f6e5d4c3b2a1teamimage00000000000000002"
+         }
+        ],
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED"
+       },
+       {
+        "id": "40:2",
+        "name": "Copy",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+         "x": 744,
+         "y": 1540,
+         "width": 576,
+         "height": 260
+        },
+        "fills": [],
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 20,
+        "layoutSizingHorizontal": "FILL",
+        "layoutSizingVertical": "HUG",
+        "layoutGrow": 1,
+        "children": [
+         {
+          "id": "144:145",
+          "name": "Title",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 744,
+           "y": 1540,
+           "width": 576,
+           "height": 44
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.10588235294117647,
+             "g": 0.10588235294117647,
+             "b": 0.10588235294117647,
+             "a": 1
+            }
+           }
+          ],
+          "characters": "Cómo trabajamos",
+          "style": {
+           "fontFamily": "DM Sans",
+           "fontPostScriptName": null,
+           "fontWeight": 700,
+           "fontSize": 36,
+           "textAutoResize": "HEIGHT",
+           "textAlignHorizontal": "LEFT",
+           "textAlignVertical": "TOP",
+           "letterSpacing": 0,
+           "lineHeightPx": 44,
+           "lineHeightPercentFontSize": 122.22222222222223,
+           "lineHeightUnit": "PIXELS"
+          },
+          "characterStyleOverrides": [],
+          "styleOverrideTable": {},
+          "lineTypes": [
+           "NONE"
+          ],
+          "lineIndentations": [
+           0
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+         },
+         {
+          "id": "146:147",
+          "name": "Steps",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 744,
+           "y": 1604,
+           "width": 576,
+           "height": 84
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.2,
+             "g": 0.2,
+             "b": 0.2,
+             "a": 1
+            }
+           }
+          ],
+          "characters": "Brief y diseño en Figma\nImportación a WordPress en minutos\nTu equipo edita con Elementor",
+          "style": {
+           "fontFamily": "DM Sans",
+           "fontPostScriptName": null,
+           "fontWeight": 400,
+           "fontSize": 18,
+           "textAutoResize": "HEIGHT",
+           "textAlignHorizontal": "LEFT",
+           "textAlignVertical": "TOP",
+           "letterSpacing": 0,
+           "lineHeightPx": 28,
+           "lineHeightPercentFontSize": 155.55555555555557,
+           "lineHeightUnit": "PIXELS"
+          },
+          "characterStyleOverrides": [],
+          "styleOverrideTable": {},
+          "lineTypes": [
+           "UNORDERED",
+           "UNORDERED",
+           "UNORDERED"
+          ],
+          "lineIndentations": [
+           1,
+           1,
+           1
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+         },
+         {
+          "id": "148:149",
+          "name": "Case link",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 744,
+           "y": 1708,
+           "width": 160,
+           "height": 24
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.3333333333333333,
+             "b": 0.7843137254901961,
+             "a": 1
+            }
+           }
+          ],
+          "characters": "Lee el caso completo",
+          "style": {
+           "fontFamily": "DM Sans",
+           "fontPostScriptName": null,
+           "fontWeight": 500,
+           "fontSize": 16,
+           "textAutoResize": "WIDTH_AND_HEIGHT",
+           "textAlignHorizontal": "LEFT",
+           "textAlignVertical": "TOP",
+           "letterSpacing": 0,
+           "lineHeightPx": 20,
+           "lineHeightPercentFontSize": 125,
+           "lineHeightUnit": "PIXELS",
+           "textDecoration": "UNDERLINE",
+           "hyperlink": {
+            "type": "URL",
+            "url": "https://example.com/caso"
+           }
+          },
+          "characterStyleOverrides": [],
+          "styleOverrideTable": {},
+          "lineTypes": [
+           "NONE"
+          ],
+          "lineIndentations": [
+           0
+          ]
+         },
+         {
+          "id": "150:151",
+          "name": "Button/Outline",
+          "type": "INSTANCE",
+          "absoluteBoundingBox": {
+           "x": 744,
+           "y": 1752,
+           "width": 170,
+           "height": 48
+          },
+          "fills": [],
+          "strokes": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.3333333333333333,
+             "b": 0.7843137254901961,
+             "a": 1
+            }
+           }
+          ],
+          "strokeWeight": 1.5,
+          "strokeAlign": "INSIDE",
+          "cornerRadius": 10,
+          "layoutMode": "HORIZONTAL",
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "AUTO",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "paddingLeft": 28,
+          "paddingRight": 28,
+          "paddingTop": 14,
+          "paddingBottom": 14,
+          "itemSpacing": 8,
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "effects": [],
+          "children": [
+           {
+            "id": "152:153",
+            "name": "Label",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 772,
+             "y": 1766,
+             "width": 114,
+             "height": 20
+            },
+            "fills": [
+             {
+              "blendMode": "NORMAL",
+              "type": "SOLID",
+              "color": {
+               "r": 0.0784313725490196,
+               "g": 0.3333333333333333,
+               "b": 0.7843137254901961,
+               "a": 1
+              }
+             }
+            ],
+            "characters": "Descargar guía",
+            "style": {
+             "fontFamily": "DM Sans",
+             "fontPostScriptName": null,
+             "fontWeight": 600,
+             "fontSize": 16,
+             "textAutoResize": "WIDTH_AND_HEIGHT",
+             "textAlignHorizontal": "LEFT",
+             "textAlignVertical": "TOP",
+             "letterSpacing": 0,
+             "lineHeightPx": 20,
+             "lineHeightPercentFontSize": 125,
+             "lineHeightUnit": "PIXELS"
+            },
+            "characterStyleOverrides": [],
+            "styleOverrideTable": {},
+            "lineTypes": [
+             "NONE"
+            ],
+            "lineIndentations": [
+             0
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "50:0",
+      "name": "Divider",
+      "type": "LINE",
+      "absoluteBoundingBox": {
+       "x": 120,
+       "y": 1976,
+       "width": 1200,
+       "height": 0
+      },
+      "strokes": [
+       {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+         "r": 0.8980392156862745,
+         "g": 0.8980392156862745,
+         "b": 0.8627450980392157,
+         "a": 1
+        }
+       }
+      ],
+      "strokeWeight": 1,
+      "fills": []
+     },
+     {
+      "id": "60:0",
+      "name": "CTA",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 1976,
+       "width": 1440,
+       "height": 288
+      },
+      "fills": [
+       {
+        "blendMode": "NORMAL",
+        "type": "GRADIENT_LINEAR",
+        "gradientHandlePositions": [
+         {
+          "x": 0,
+          "y": 0.5
+         },
+         {
+          "x": 1,
+          "y": 0.5
+         },
+         {
+          "x": 0,
+          "y": 1
+         }
+        ],
+        "gradientStops": [
+         {
+          "color": {
+           "r": 0.0784313725490196,
+           "g": 0.3333333333333333,
+           "b": 0.7843137254901961,
+           "a": 1
+          },
+          "position": 0
+         },
+         {
+          "color": {
+           "r": 0.6784313725490196,
+           "g": 0.7607843137254902,
+           "b": 0.8470588235294118,
+           "a": 1
+          },
+          "position": 0.6
+         },
+         {
+          "color": {
+           "r": 0.9137254901960784,
+           "g": 0.9450980392156862,
+           "b": 0.22745098039215686,
+           "a": 1
+          },
+          "position": 1
+         }
+        ]
+       }
+      ],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 24,
+      "counterAxisAlignItems": "CENTER",
+      "paddingLeft": 120,
+      "paddingRight": 120,
+      "paddingTop": 80,
+      "paddingBottom": 80,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "children": [
+       {
+        "id": "154:155",
+        "name": "CTA title",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 440,
+         "y": 2056,
+         "width": 560,
+         "height": 48
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 1,
+           "g": 1,
+           "b": 1,
+           "a": 1
+          }
+         }
+        ],
+        "characters": "¿Tienes el diseño en Figma?",
+        "style": {
+         "fontFamily": "DM Sans",
+         "fontPostScriptName": null,
+         "fontWeight": 700,
+         "fontSize": 40,
+         "textAutoResize": "WIDTH_AND_HEIGHT",
+         "textAlignHorizontal": "CENTER",
+         "textAlignVertical": "TOP",
+         "letterSpacing": 0,
+         "lineHeightPx": 48,
+         "lineHeightPercentFontSize": 120,
+         "lineHeightUnit": "PIXELS"
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "156:157",
+        "name": "Button/White",
+        "type": "INSTANCE",
+        "absoluteBoundingBox": {
+         "x": 630,
+         "y": 2128,
+         "width": 180,
+         "height": 56
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 1,
+           "g": 1,
+           "b": 1,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "strokeWeight": 0,
+        "strokeAlign": "INSIDE",
+        "cornerRadius": 999,
+        "layoutMode": "HORIZONTAL",
+        "primaryAxisSizingMode": "AUTO",
+        "counterAxisSizingMode": "AUTO",
+        "primaryAxisAlignItems": "CENTER",
+        "counterAxisAlignItems": "CENTER",
+        "paddingLeft": 34,
+        "paddingRight": 34,
+        "paddingTop": 18,
+        "paddingBottom": 18,
+        "itemSpacing": 8,
+        "layoutSizingHorizontal": "HUG",
+        "layoutSizingVertical": "HUG",
+        "effects": [],
+        "children": [
+         {
+          "id": "158:159",
+          "name": "Label",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 664,
+           "y": 2146,
+           "width": 112,
+           "height": 20
+          },
+          "fills": [
+           {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.3333333333333333,
+             "b": 0.7843137254901961,
+             "a": 1
+            }
+           }
+          ],
+          "characters": "Empezar ahora",
+          "style": {
+           "fontFamily": "DM Sans",
+           "fontPostScriptName": null,
+           "fontWeight": 600,
+           "fontSize": 16,
+           "textAutoResize": "WIDTH_AND_HEIGHT",
+           "textAlignHorizontal": "LEFT",
+           "textAlignVertical": "TOP",
+           "letterSpacing": 0,
+           "lineHeightPx": 20,
+           "lineHeightPercentFontSize": 125,
+           "lineHeightUnit": "PIXELS"
+          },
+          "characterStyleOverrides": [],
+          "styleOverrideTable": {},
+          "lineTypes": [
+           "NONE"
+          ],
+          "lineIndentations": [
+           0
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "70:0",
+      "name": "Footer",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 2264,
+       "width": 1440,
+       "height": 84
+      },
+      "fills": [
+       {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+         "r": 0.06666666666666667,
+         "g": 0.06666666666666667,
+         "b": 0.06666666666666667,
+         "a": 1
+        }
+       }
+      ],
+      "layoutMode": "HORIZONTAL",
+      "primaryAxisAlignItems": "SPACE_BETWEEN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingLeft": 120,
+      "paddingRight": 120,
+      "paddingTop": 32,
+      "paddingBottom": 32,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "children": [
+       {
+        "id": "160:161",
+        "name": "Copyright",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 120,
+         "y": 2296,
+         "width": 160,
+         "height": 20
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 0.6666666666666666,
+           "g": 0.6666666666666666,
+           "b": 0.6666666666666666,
+           "a": 1
+          }
+         }
+        ],
+        "characters": "© 2026 Estudio Demo",
+        "style": {
+         "fontFamily": "DM Sans",
+         "fontPostScriptName": null,
+         "fontWeight": 400,
+         "fontSize": 14,
+         "textAutoResize": "WIDTH_AND_HEIGHT",
+         "textAlignHorizontal": "LEFT",
+         "textAlignVertical": "TOP",
+         "letterSpacing": 0,
+         "lineHeightPx": 18,
+         "lineHeightPercentFontSize": 128.57142857142858,
+         "lineHeightUnit": "PIXELS"
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       },
+       {
+        "id": "162:163",
+        "name": "Email",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 1120,
+         "y": 2296,
+         "width": 200,
+         "height": 20
+        },
+        "fills": [
+         {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+           "r": 0.6666666666666666,
+           "g": 0.6666666666666666,
+           "b": 0.6666666666666666,
+           "a": 1
+          }
+         }
+        ],
+        "characters": "hola@estudio-demo.example",
+        "style": {
+         "fontFamily": "DM Sans",
+         "fontPostScriptName": null,
+         "fontWeight": 400,
+         "fontSize": 14,
+         "textAutoResize": "WIDTH_AND_HEIGHT",
+         "textAlignHorizontal": "LEFT",
+         "textAlignVertical": "TOP",
+         "letterSpacing": 0,
+         "lineHeightPx": 18,
+         "lineHeightPercentFontSize": 128.57142857142858,
+         "lineHeightUnit": "PIXELS",
+         "hyperlink": {
+          "type": "URL",
+          "url": "mailto:hola@estudio-demo.example"
+         }
+        },
+        "characterStyleOverrides": [],
+        "styleOverrideTable": {},
+        "lineTypes": [
+         "NONE"
+        ],
+        "lineIndentations": [
+         0
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "components": {},
+   "componentSets": {},
+   "schemaVersion": 0,
+   "styles": {}
+  }
+ }
+}

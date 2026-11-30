@@ -1,0 +1,9 @@
+{
+  "name": "PagePort demo: landing y blog",
+  "id": "pageport-demo-landing-blog",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": { "allowedDomains": ["none"] }
+}

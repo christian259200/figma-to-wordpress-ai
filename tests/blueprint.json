@@ -1,0 +1,11 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"landingPage": "/wp-admin/admin.php?page=pageport-figma",
+	"steps": [
+		{ "step": "installTheme", "themeData": { "resource": "wordpress.org/themes", "slug": "hello-elementor" } },
+		{ "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "elementor" } },
+		{ "step": "activatePlugin", "pluginPath": "pageport/pageport.php" },
+		{ "step": "setSiteOptions", "options": { "permalink_structure": "/%postname%/" } },
+		{ "step": "runPHP", "code": "<?php require '/wordpress/wp-load.php'; delete_transient( 'elementor_activation_redirect' ); update_option( 'elementor_onboarded', true ); flush_rewrite_rules(); echo 'ready';" }
+	]
+}

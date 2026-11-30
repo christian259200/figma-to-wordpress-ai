@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" role="img" aria-label="Gráfico de crecimiento sobre el skyline de Madrid">
+<rect width="560" height="460" rx="28" fill="#14110f"/>
+<circle cx="430" cy="120" r="70" fill="#d9381e"/>
+<g stroke="#2e2924" stroke-width="1"><path d="M40 110h480M40 190h480M40 270h480"/></g>
+<g fill="#2a2520">
+<rect x="40" y="290" width="46" height="130"/><rect x="92" y="250" width="34" height="170"/>
+<path d="M134 420V200l22-40 22 40v220z"/><rect x="186" y="270" width="52" height="150"/>
+<path d="M246 420V230h14v-30h10v-24h8v24h10v30h14v190z"/>
+<rect x="310" y="300" width="40" height="120"/>
+<path d="M358 420V160l26 18v242z"/><path d="M392 420V178l26-18v260z"/>
+<rect x="426" y="240" width="44" height="180"/><rect x="476" y="310" width="44" height="110"/>
+</g>
+<g fill="#f6f1e7" opacity=".5">
+<rect x="50" y="305" width="6" height="8"/><rect x="66" y="325" width="6" height="8"/><rect x="100" y="270" width="6" height="8"/><rect x="198" y="290" width="6" height="8"/><rect x="216" y="320" width="6" height="8"/><rect x="322" y="320" width="6" height="8"/><rect x="438" y="262" width="6" height="8"/><rect x="452" y="300" width="6" height="8"/><rect x="488" y="330" width="6" height="8"/>
+</g>
+<path d="M56 360 L140 330 L224 340 L308 270 L392 240 L500 110" fill="none" stroke="#f6f1e7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#f6f1e7"><circle cx="56" cy="360" r="7"/><circle cx="140" cy="330" r="7"/><circle cx="224" cy="340" r="7"/><circle cx="308" cy="270" r="7"/><circle cx="392" cy="240" r="7"/></g>
+<circle cx="500" cy="110" r="12" fill="#f6f1e7" stroke="#14110f" stroke-width="4"/>
+<rect x="40" y="40" width="150" height="54" rx="12" fill="#f6f1e7"/>
+<text x="56" y="62" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#6b635a">Leads este mes</text>
+<text x="56" y="84" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#14110f">+38%</text>
+</svg>

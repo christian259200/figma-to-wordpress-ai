@@ -1,0 +1,87 @@
+{
+ "name": "Estudio Demo",
+ "lastModified": "2026-11-20T10:00:00Z",
+ "version": "1234567890",
+ "document": {
+  "id": "0:0",
+  "name": "Document",
+  "type": "DOCUMENT",
+  "children": [
+   {
+    "id": "0:1",
+    "name": "Página 1",
+    "type": "CANVAS",
+    "children": [
+     {
+      "id": "1:2",
+      "name": "Landing Demo",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 0,
+       "width": 1440,
+       "height": 2348
+      },
+      "fills": [
+       {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+         "r": 0.9686274509803922,
+         "g": 0.9686274509803922,
+         "b": 0.9411764705882353,
+         "a": 1
+        }
+       }
+      ],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 0,
+      "counterAxisAlignItems": "CENTER",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "FIXED",
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "clipsContent": true,
+      "exportSettings": []
+     },
+     {
+      "id": "1:3",
+      "name": "Landing Mobile",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 0,
+       "width": 1440,
+       "height": 2348
+      },
+      "fills": [
+       {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+         "r": 0.9686274509803922,
+         "g": 0.9686274509803922,
+         "b": 0.9411764705882353,
+         "a": 1
+        }
+       }
+      ],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 0,
+      "counterAxisAlignItems": "CENTER",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "FIXED",
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "clipsContent": true,
+      "exportSettings": []
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+# Build output and archives
+*.zip
+dist/
+
+# Dependencies
+node_modules/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Test run output
+tests/out/
+tests/.playground/
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
